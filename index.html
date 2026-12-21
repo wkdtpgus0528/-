@@ -1,168 +1,260 @@
 
     <!-- ============================================================
-         ④ 주요 프로젝트 + 분야 필터
+         ⑦ 자주 묻는 질문
          ============================================================ -->
-    <section id="projects" class="section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Projects</span>
-          <h2 class="section-title">주요 프로젝트</h2>
-          <p class="section-desc">
-            분야별로 볼 수 있도록 필터를 두었습니다. 각 카드에는 무엇을 왜 만들었는지,
-            어떤 역할이었고 결과는 무엇이었는지 적습니다.
-          </p>
-        </div>
-
-        <div class="filter-bar" role="group" aria-label="프로젝트 분야 필터">
-          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
-          <button class="filter-btn" type="button" data-filter="math" aria-pressed="false">수학</button>
-          <button class="filter-btn" type="button" data-filter="programming" aria-pressed="false">프로그래밍</button>
-          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI 활용</button>
-        </div>
-
-        <div class="project-grid" id="projectGrid">
-          <article class="project-card" data-category="math">
-            <div class="project-thumb">
-              <!-- 이미지가 있으면 <img src="..." alt="..." /> 로 교체 -->
-              이미지 자리
-            </div>
-            <div class="project-body">
-              <ul class="project-tags">
-                <li>수학</li>
-                <li>연습 프로젝트</li>
-              </ul>
-              <h3>수학 연습 문제 풀이 정리 노트</h3>
-              <p class="project-meta"><strong>소개</strong> 수학 문제를 풀며 풀이 과정과 이유를 한 줄씩 정리해 남긴 개인 학습 기록입니다.</p>
-              <p class="project-meta"><strong>해결하려던 문제</strong> 문제 답만 외우면 비슷한 문제에서 다시 막히는 게 답답했습니다. ‘왜 그 순서인지’가 남으면 좋겠다고 생각했습니다.</p>
-              <p class="project-meta"><strong>진행 과정</strong> 문제를 풀고, 풀이를 다시 읽으며 틀린 부분을 표시한 뒤, 개념을 짧게 요약해 함께 적는 방식으로 진행했습니다.</p>
-              <p class="project-meta"><strong>나의 역할</strong> 혼자 진행(문제 선정, 풀이, 정리 모두)</p>
-              <p class="project-meta"><strong>사용 도구</strong> 종이 노트와 메모 앱(도구 이름은 직접 적어 주세요)</p>
-              <div class="project-links">
-                <a href="#" aria-disabled="true">결과물 링크 (입력 필요)</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="programming">
-            <div class="project-thumb">이미지 자리</div>
-            <div class="project-body">
-              <ul class="project-tags">
-                <li>프로그래밍</li>
-                <li>연습 프로젝트</li>
-              </ul>
-              <h3>간단한 계산 도우미 만들기 (연습)</h3>
-              <p class="project-meta"><strong>소개</strong> 자주 하는 계산을 빠르게 해 보려고 직접 만든 작은 연습용 도구입니다.</p>
-              <p class="project-meta"><strong>해결하려던 문제</strong> 계산할 때마다 손으로 두 번 세는 게 번거로웠습니다.</p>
-              <p class="project-meta"><strong>진행 과정</strong> 무엇을 계산할지 정하고, 입력과 결과를 보여 주는 최소한의 구조부터 만들어 하나씩 붙여 보았습니다. 에러가 나면 원인을 찾아 고쳐 보는 과정을 반복했습니다.</p>
-              <p class="project-meta"><strong>나의 역할</strong> 혼자 기획·작성·테스트</p>
-              <p class="project-meta"><strong>사용 도구</strong> (만든 언어와 도구를 적어 주세요)</p>
-              <div class="project-links">
-                <a href="#" aria-disabled="true">결과물 링크 (입력 필요)</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="ai">
-            <div class="project-thumb">이미지 자리</div>
-            <div class="project-body">
-              <ul class="project-tags">
-                <li>AI 활용</li>
-                <li>연습 프로젝트</li>
-              </ul>
-              <h3>개념 설명 초안 만들기 (baze ai 활용)</h3>
-              <p class="project-meta"><strong>소개</strong> baze ai로 개념 설명 초안을 만들고, 내가 이해한 내용으로 고쳐 쓰는 연습입니다.</p>
-              <p class="project-meta"><strong>해결하려던 문제</strong> 설명을 그대로 베끼면 이해가 잘 안 되는 경우가 많아, 내 언어로 다시 쓰는 연습이 필요했습니다.</p>
-              <p class="project-meta"><strong>진행 과정</strong> 초안을 받은 뒤 어려운 부분을 표시하고, 쉬운 말로 바꾸고, 예시를 하나 붙여 다시 읽으며 다듬었습니다.</p>
-              <p class="project-meta"><strong>나의 역할</strong> 요청 내용 정리, 초안 검토·수정, 최종 정리 모두 직접</p>
-              <p class="project-meta"><strong>사용 도구</strong> baze ai</p>
-              <div class="project-links">
-                <a href="#" aria-disabled="true">결과물 링크 (입력 필요)</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <p class="empty-note is-hidden" id="emptyNote">
-          이 분야에는 아직 등록한 프로젝트가 없습니다.
-        </p>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         ⑤ 경력과 활동
-         ============================================================ -->
-    <section id="career">
+    <section id="faq">
       <div class="container">
         <div class="section-head reveal" style="text-align: center;">
-          <span class="section-kicker">Career &amp; Activities</span>
-          <h2 class="section-title">경력과 활동</h2>
+          <span class="section-kicker">FAQ</span>
+          <h2 class="section-title">자주 묻는 질문</h2>
           <p class="section-desc" style="margin-left: auto; margin-right: auto;">
-            주요 경력과 활동을 시간 순서로 정리합니다. 확인해 주신 내용 외에는 넣지 않았습니다.
+            방문자가 궁금해할 만한 질문과 답변입니다.
           </p>
         </div>
 
-        <ol class="timeline">
-          <li class="timeline-item reveal">
-            <span class="timeline-year">중학교 1학년</span>
-            <h3>통일 글짓기 입상</h3>
-            <p>중학교 1학년 때 통일 글짓기에서 입상했습니다.</p>
-          </li>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>어떤 분야에서 활동하나요?</summary>
+            <div class="faq-answer">
+              <p>
+                수학을 중심으로 생각하고 정리하는 것을 좋아하며, baze ai를 보유하고 있습니다.
+                프로그래밍은 작은 연습용 도구를 직접 만들어 본 단계이고,
+                앞으로는 더 큰 것을 만들어 보는 쪽으로 넓힐 계획입니다.
+              </p>
+            </div>
+          </details>
 
-          <!-- 추가 경력을 넣는 방법: 위 <li>를 복사해 연도/활동/설명을 바꿔 주세요.
-          <li class="timeline-item reveal">
-            <span class="timeline-year">연도</span>
-            <h3>활동 이름</h3>
-            <p>어떤 활동이었고 어떤 결과였는지 적어 주세요.</p>
-          </li>
-          -->
-        </ol>
+          <details class="faq-item reveal">
+            <summary>어떤 프로젝트를 했나요?</summary>
+            <div class="faq-answer">
+              <p>
+                수학 문제 풀이를 정리한 학습 노트, 간단한 계산 도우미 만들기 연습,
+                baze ai로 개념 설명 초안을 다듬은 연습이 있습니다.
+                자세한 내용과 결과물 링크는 '주요 프로젝트' 섹션에서 볼 수 있습니다.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>경력과 수상 내역이 있나요?</summary>
+            <div class="faq-answer">
+              <p>
+                중학교 1학년 때 통일 글짓기에서 입상했습니다. 그 밖의 경력은
+                현재 입력 중이며, 확인되는 대로 '경력과 활동' 섹션에 추가할 예정입니다.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>문의는 어떻게 하면 되나요?</summary>
+            <div class="faq-answer">
+              <p>아래 '연락하기' 섹션에서 이메일로 문의하실 수 있습니다. 이메일 주소는 입력란에 표시해 두었으니 확인해 주세요.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>가능한 작업 범위는 어떻게 되나요?</summary>
+            <div class="faq-answer">
+              <p>
+                지금은 수학 학습 정리와 설명 자료 만들기를 중심으로 돕고,
+                작은 연습용 프로그램이나 baze ai를 활용한 초안 정리도 함께 할 수 있습니다.
+                큰 프로젝트나 일정·비용은 입력 중이며, 확인되면 이 답변에 추가할 예정입니다.
+              </p>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
     <!-- ============================================================
-         ⑥ 일상과 관심사
+         ⑧ 연락하기
          ============================================================ -->
-    <section id="daily" class="section-alt">
+    <section id="contact" class="section-alt">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-kicker">Everyday</span>
-          <h2 class="section-title">일상과 관심사</h2>
+          <span class="section-kicker">Contact</span>
+          <h2 class="section-title">연락하기</h2>
           <p class="section-desc">
-            전문성만으로는 다 담기지 않는, 이 사람이 어떤 일상을 보내는지 보여 주는 부분입니다.
+            궁금한 점이나 함께 해보고 싶은 일이 있으면 연락 주세요.
           </p>
         </div>
 
-        <div class="daily-grid">
-          <div class="daily-card reveal">
-            <h3>취미: 바닥 쓰레기 줍기</h3>
-            <p>
-              일상 속에서 바닥의 쓰레기를 줍는 것을 좋아합니다. 작은 행동이 주변을 조금
-              더 깨끗하게 만든다고 생각합니다.
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <h3>연락처</h3>
+
+            <div class="contact-email">
+              <span class="email-text" id="emailText">이메일 주소 (입력 전)</span>
+              <button class="btn btn-small btn-ghost" type="button" id="copyEmailBtn">이메일 복사</button>
+              <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <ul class="sns-list">
+              <li><a href="#">SNS 링크 (입력 필요)</a></li>
+            </ul>
+
+            <p class="contact-note">
+              문의할 때 함께 보내면 좋은 정보:
+              <ul>
+                <li>무엇을 도와드리면 되는지 (목표·상황)</li>
+                <li>원하는 결과물과 범위</li>
+                <li>희망 일정</li>
+                <li>참고 자료나 링크가 있으면 함께</li>
+              </ul>
             </p>
           </div>
 
-          <div class="daily-card reveal">
-            <h3>좋아하는 것</h3>
-            <p>
-              조용한 곳에서 문제를 천천히 푸는 시간, 그리고 뭔가를 만들고 나서
-              ‘이게 되네’ 하는 순간을 좋아합니다. 사소한 것도 끝까지 해 보고
-              싶은 편이라, 좋아하는 것도 그 과정으로 이어지는 것들이 많습니다.
+          <div class="card contact-card reveal">
+            <h3>안내</h3>
+            <p class="contact-note" style="margin-top: 0;">
+              이 페이지는 하나의 HTML 파일로 만든 포트폴리오입니다. 실제 이메일 전송이나
+              SNS 연결은 아래 주소·링크를 채워야 작동합니다.
+            </p>
+            <p class="contact-note">
+              외부 서비스(예: 폼 전송 서비스, 지도, 메신저 링크)를 연결하려면 해당 서비스의
+              주소나 키를 이 파일에 넣어야 하며, 그 부분은 이 코드에 포함되어 있지 않습니다.
             </p>
           </div>
-
-          <div class="daily-card reveal">
-            <h3>영감을 주는 활동</h3>
-            <p>
-              작은 일을 꾸준히 해 내는 사람들을 보면 영감이 생깁니다.
-              잘해야 시작한다는 생각보다는, 일단 시작해 보고 고치는 쪽이
-              더 재미있다는 걸 요즘 자주 느낍니다.
-            </p>
-          </div>
-        </div>
-
-        <div class="value-note reveal">
-          중요하게 생각하는 가치: <strong>일체유심조</strong>
-          — 마음(생각)이 상황을 좌우한다는 뜻으로 받아들이고 있습니다.
         </div>
       </div>
     </section>
+  </main>
+
+  <button class="to-top" id="toTop" type="button" aria-label="맨 위로 이동">↑</button>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* 1) 모바일 메뉴 열고 닫기 */
+      var menuToggle = document.getElementById("menuToggle");
+      var mobileMenu = document.getElementById("mobileMenu");
+
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener("click", function () {
+          var isOpen = mobileMenu.classList.toggle("is-open");
+          menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          menuToggle.setAttribute("aria-label", isOpen ? "메뉴 닫기" : "메뉴 열기");
+        });
+
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileMenu.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "메뉴 열기");
+          });
+        });
+      }
+
+      /* 2) 프로젝트 분야 필터 */
+      var filterButtons = document.querySelectorAll(".filter-btn");
+      var projectCards = document.querySelectorAll(".project-card");
+      var emptyNote = document.getElementById("emptyNote");
+
+      filterButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          var filter = button.getAttribute("data-filter");
+
+          filterButtons.forEach(function (b) {
+            b.classList.remove("is-active");
+            b.setAttribute("aria-pressed", "false");
+          });
+          button.classList.add("is-active");
+          button.setAttribute("aria-pressed", "true");
+
+          var visibleCount = 0;
+
+          projectCards.forEach(function (card) {
+            var category = card.getAttribute("data-category");
+            var show = (filter === "all") || (category === filter);
+            card.classList.toggle("is-hidden", !show);
+            if (show) { visibleCount += 1; }
+          });
+
+          if (emptyNote) {
+            emptyNote.classList.toggle("is-hidden", visibleCount > 0);
+          }
+        });
+      });
+
+      /* 3) 이메일 복사 버튼 */
+      var copyBtn = document.getElementById("copyEmailBtn");
+      var emailText = document.getElementById("emailText");
+      var copyFeedback = document.getElementById("copyFeedback");
+
+      if (copyBtn && emailText && copyFeedback) {
+        copyBtn.addEventListener("click", function () {
+          var value = emailText.textContent.trim();
+
+          if (value === "" || value === "이메일 주소 (입력 전)" || value.indexOf("입력 전") !== -1) {
+            copyFeedback.textContent = "이메일 주소를 먼저 입력해 주세요.";
+            return;
+          }
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(value).then(function () {
+              copyFeedback.textContent = "복사되었습니다.";
+            }).catch(function () {
+              copyFeedback.textContent = "복사에 실패했습니다. 직접 선택해 복사해 주세요.";
+            });
+          } else {
+            var temp = document.createElement("textarea");
+            temp.value = value;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+              document.execCommand("copy");
+              copyFeedback.textContent = "복사되었습니다.";
+            } catch (e) {
+              copyFeedback.textContent = "복사에 실패했습니다. 직접 선택해 복사해 주세요.";
+            }
+            document.body.removeChild(temp);
+          }
+        });
+      }
+
+      /* 4) 맨 위로 이동 버튼 */
+      var toTop = document.getElementById("toTop");
+
+      if (toTop) {
+        function toggleToTop() {
+          if (window.scrollY > 400) {
+            toTop.classList.add("is-visible");
+          } else {
+            toTop.classList.remove("is-visible");
+          }
+        }
+
+        window.addEventListener("scroll", toggleToTop, { passive: true });
+        toggleToTop();
+
+        toTop.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      /* 5) 가벼운 등장 애니메이션 */
+      var revealItems = document.querySelectorAll(".reveal");
+
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealItems.forEach(function (item) {
+          observer.observe(item);
+        });
+      } else {
+        revealItems.forEach(function (item) {
+          item.classList.add("is-visible");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
