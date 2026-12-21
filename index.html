@@ -1,187 +1,159 @@
-<body>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#home">세현<span>찡</span></a>
-
-      <nav aria-label="주요 메뉴">
-        <ul class="menu">
-          <li><a href="#about">나의 이야기</a></li>
-          <li><a href="#skills">전문 분야</a></li>
-          <li><a href="#projects">프로젝트</a></li>
-          <li><a href="#career">경력</a></li>
-          <li><a href="#daily">일상과 관심사</a></li>
-          <li><a href="#faq">자주 묻는 질문</a></li>
-          <li><a href="#contact">연락하기</a></li>
-        </ul>
-      </nav>
-
-      <button class="menu-toggle" id="menuToggle" type="button"
-              aria-expanded="false" aria-controls="mobileMenu" aria-label="메뉴 열기">
-        ☰
-      </button>
-    </div>
-
-    <nav aria-label="모바일 메뉴">
-      <ul class="mobile-menu" id="mobileMenu">
-        <li><a href="#about">나의 이야기</a></li>
-        <li><a href="#skills">전문 분야</a></li>
-        <li><a href="#projects">프로젝트</a></li>
-        <li><a href="#career">경력</a></li>
-        <li><a href="#daily">일상과 관심사</a></li>
-        <li><a href="#faq">자주 묻는 질문</a></li>
-        <li><a href="#contact">연락하기</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <h1 class="hero-name">학생 (세현찡)</h1>
-          <p class="hero-intro">안녕하세요 세현찡입니다</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
-            <a class="btn btn-ghost" href="#contact">문의하기</a>
-          </div>
-        </div>
-
-        <div class="profile-frame">
-          <div class="profile-placeholder">
-            <span class="icon" aria-hidden="true">🌱</span>
-            <span>프로필 이미지 자리<br />(사진을 넣으면 여기에 표시됩니다)</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section-alt">
+    <section id="projects" class="section-alt">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-kicker">My Story</span>
-          <h2 class="section-title">나의 이야기</h2>
+          <span class="section-kicker">Projects</span>
+          <h2 class="section-title">주요 프로젝트</h2>
           <p class="section-desc">
-            어떤 계기로 지금 일을 시작했는지, 무엇을 관심 있게 보고 있고 앞으로 무엇을 이루고 싶은지
-            짧게 정리한 공간입니다.
+            분야별로 볼 수 있도록 필터를 두었습니다. 각 카드에는 무엇을 왜 만들었는지,
+            어떤 역할이었고 결과는 무엇이었는지 적습니다.
           </p>
         </div>
 
-        <div class="story-grid">
-          <div class="card story-card reveal">
-            <h3>시작하게 된 계기</h3>
-            <p>
-              원래는 수학을 배우는 게 좋아서 시작했습니다. 문제를 풀다가
-              ‘왜 이렇게 되는지’가 궁금해지면 그 부분을 더 파고드는 편이었고,
-              그런 과정을 사람들과 나누고 싶어서 지금의 일을 하게 되었습니다.
-            </p>
-          </div>
-
-          <div class="card story-card reveal">
-            <h3>관심 분야</h3>
-            <p>
-              수학을 중심으로 생각하고 정리하는 것을 좋아합니다. 문제를 어떤 순서로 풀어갈지
-              고민하는 과정에서 흥미를 느낍니다.
-            </p>
-          </div>
-
-          <div class="card story-card reveal">
-            <h3>앞으로 이루고 싶은 목표</h3>
-            <p>
-              수학 개념을 쉽게 풀어 주는 자료를 직접 만들어 보고, 배운 내용을
-              정리한 글을 꾸준히 쌓아 가는 것이 목표입니다. 언젠가는 혼자서도
-              끝까지 만들어 내는 프로젝트를 하나 해 보는 것이 바람입니다.
-            </p>
-          </div>
+        <div class="filter-bar" role="group" aria-label="프로젝트 분야 필터">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button class="filter-btn" type="button" data-filter="math" aria-pressed="false">수학</button>
+          <button class="filter-btn" type="button" data-filter="programming" aria-pressed="false">프로그래밍</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI 활용</button>
         </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card" data-category="math">
+            <div class="project-thumb">
+              <!-- 이미지가 있으면 <img src="..." alt="..." /> 로 교체 -->
+              이미지 자리
+            </div>
+            <div class="project-body">
+              <ul class="project-tags">
+                <li>수학</li>
+                <li>연습 프로젝트</li>
+              </ul>
+              <h3>수학 연습 문제 풀이 정리 노트</h3>
+              <p class="project-meta"><strong>소개</strong> 수학 문제를 풀며 풀이 과정과 이유를 한 줄씩 정리해 남긴 개인 학습 기록입니다.</p>
+              <p class="project-meta"><strong>해결하려던 문제</strong> 문제 답만 외우면 비슷한 문제에서 다시 막히는 게 답답했습니다. ‘왜 그 순서인지’가 남으면 좋겠다고 생각했습니다.</p>
+              <p class="project-meta"><strong>진행 과정</strong> 문제를 풀고, 풀이를 다시 읽으며 틀린 부분을 표시한 뒤, 개념을 짧게 요약해 함께 적는 방식으로 진행했습니다.</p>
+              <p class="project-meta"><strong>나의 역할</strong> 혼자 진행(문제 선정, 풀이, 정리 모두)</p>
+              <p class="project-meta"><strong>사용 도구</strong> 종이 노트와 메모 앱(도구 이름은 직접 적어 주세요)</p>
+              <div class="project-links">
+                <a href="#" aria-disabled="true">결과물 링크 (입력 필요)</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="programming">
+            <div class="project-thumb">이미지 자리</div>
+            <div class="project-body">
+              <ul class="project-tags">
+                <li>프로그래밍</li>
+                <li>연습 프로젝트</li>
+              </ul>
+              <h3>간단한 계산 도우미 만들기 (연습)</h3>
+              <p class="project-meta"><strong>소개</strong> 자주 하는 계산을 빠르게 해 보려고 직접 만든 작은 연습용 도구입니다.</p>
+              <p class="project-meta"><strong>해결하려던 문제</strong> 계산할 때마다 손으로 두 번 세는 게 번거로웠습니다.</p>
+              <p class="project-meta"><strong>진행 과정</strong> 무엇을 계산할지 정하고, 입력과 결과를 보여 주는 최소한의 구조부터 만들어 하나씩 붙여 보았습니다. 에러가 나면 원인을 찾아 고쳐 보는 과정을 반복했습니다.</p>
+              <p class="project-meta"><strong>나의 역할</strong> 혼자 기획·작성·테스트</p>
+              <p class="project-meta"><strong>사용 도구</strong> (만든 언어와 도구를 적어 주세요)</p>
+              <div class="project-links">
+                <a href="#" aria-disabled="true">결과물 링크 (입력 필요)</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-thumb">이미지 자리</div>
+            <div class="project-body">
+              <ul class="project-tags">
+                <li>AI 활용</li>
+                <li>연습 프로젝트</li>
+              </ul>
+              <h3>개념 설명 초안 만들기 (baze ai 활용)</h3>
+              <p class="project-meta"><strong>소개</strong> baze ai로 개념 설명 초안을 만들고, 내가 이해한 내용으로 고쳐 쓰는 연습입니다.</p>
+              <p class="project-meta"><strong>해결하려던 문제</strong> 설명을 그대로 베끼면 이해가 잘 안 되는 경우가 많아, 내 언어로 다시 쓰는 연습이 필요했습니다.</p>
+              <p class="project-meta"><strong>진행 과정</strong> 초안을 받은 뒤 어려운 부분을 표시하고, 쉬운 말로 바꾸고, 예시를 하나 붙여 다시 읽으며 다듬었습니다.</p>
+              <p class="project-meta"><strong>나의 역할</strong> 요청 내용 정리, 초안 검토·수정, 최종 정리 모두 직접</p>
+              <p class="project-meta"><strong>사용 도구</strong> baze ai</p>
+              <div class="project-links">
+                <a href="#" aria-disabled="true">결과물 링크 (입력 필요)</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-note is-hidden" id="emptyNote">
+          이 분야에는 아직 등록한 프로젝트가 없습니다.
+        </p>
       </div>
     </section>
 
-    <section id="skills">
+    <section id="career">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Expertise &amp; Strengths</span>
-          <h2 class="section-title">전문 분야와 강점</h2>
-          <p class="section-desc">
-            무엇을 할 수 있는지, 실제 어떤 상황에 쓰이는지 함께 적었습니다.
-            기술 이름만 나열하지 않고 활용 예시로 연결했습니다.
+        <div class="section-head reveal" style="text-align: center;">
+          <span class="section-kicker">Career &amp; Activities</span>
+          <h2 class="section-title">경력과 활동</h2>
+          <p class="section-desc" style="margin-left: auto; margin-right: auto;">
+            주요 경력과 활동을 시간 순서로 정리합니다. 확인해 주신 내용 외에는 넣지 않았습니다.
           </p>
         </div>
 
-        <div class="field-grid">
-          <article class="field-card reveal">
-            <div class="field-icon" aria-hidden="true">📐</div>
-            <h3>수학</h3>
-            <p class="field-role">할 수 있는 일: 문제와 규칙을 정리하고 계산·풀이 과정을 설명하기</p>
-            <p>
-              주어진 조건에서 필요한 값을 찾아내는 일을 합니다. 학교 수학 문제나 과제처럼
-              단계적으로 풀어야 하는 상황에서 풀이 순서를 정리하고, 왜 그렇게 되는지
-              말로 설명하는 데 쓸 수 있습니다.
-            </p>
-            <ul>
-              <li>활용 예시: 문제 풀이 과정 정리, 계산 검산, 개념 설명</li>
-              <li>활용 예시: 숫자와 조건을 표로 정리해 비교하기</li>
-            </ul>
-          </article>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-year">중학교 1학년</span>
+            <h3>통일 글짓기 입상</h3>
+            <p>중학교 1학년 때 통일 글짓기에서 입상했습니다.</p>
+          </li>
 
-          <article class="field-card reveal">
-            <div class="field-icon" aria-hidden="true">💻</div>
-            <h3>프로그래밍</h3>
-            <p class="field-role">할 수 있는 일: 직접 만든 작은 프로그램과 그 결과를 정리하기</p>
-            <p>
-              프로그래밍은 배우는 단계입니다. 작은 계산 도구나 간단한 웹 페이지를
-              직접 만들어 보면서, 코드가 ‘읽히는’ 것과 ‘동작하는’ 것이 다르다는 걸
-              익히고 있습니다. 아직 큰 프로젝트 경험은 많지 않아서, 지금은 작은
-              것을 끝까지 완성하는 데 집중하고 있습니다.
-            </p>
-            <ul>
-              <li>활용 예시: 간단한 계산·정리용 프로그램 만들기</li>
-              <li>활용 예시: 배운 내용을 간단한 페이지나 글로 정리해 공유하기</li>
-            </ul>
-          </article>
+          <!-- 추가 경력을 넣는 방법: 위 <li>를 복사해 연도/활동/설명을 바꿔 주세요.
+          <li class="timeline-item reveal">
+            <span class="timeline-year">연도</span>
+            <h3>활동 이름</h3>
+            <p>어떤 활동이었고 어떤 결과였는지 적어 주세요.</p>
+          </li>
+          -->
+        </ol>
+      </div>
+    </section>
 
-          <article class="field-card reveal">
-            <div class="field-icon" aria-hidden="true">🤖</div>
-            <h3>AI 도구 활용 (baze ai)</h3>
-            <p class="field-role">할 수 있는 일: AI 도구를 보조적으로 활용해 정리·초안 만들기</p>
-            <p>
-              baze ai를 보유하고 있습니다. 아이디어를 정리하거나 글 초안을 잡는 등
-              보조적으로 활용하는 방향으로 쓸 수 있습니다.
-            </p>
-            <ul>
-              <li>활용 예시: 생각 정리와 초안 작성 보조</li>
-              <li>활용 예시: 수학 개념 설명 문안을 다듬거나, 아이디어를 목록으로 정리하는 데 사용</li>
-            </ul>
-          </article>
+    <section id="daily" class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Everyday</span>
+          <h2 class="section-title">일상과 관심사</h2>
+          <p class="section-desc">
+            전문성만으로는 다 담기지 않는, 이 사람이 어떤 일상을 보내는지 보여 주는 부분입니다.
+          </p>
         </div>
 
-        <div class="strength-block reveal">
-          <h3>나의 강점 3가지</h3>
-          <div class="strength-grid">
-            <div class="strength-item">
-              <span class="num">STRENGTH 01</span>
-              <strong>착하다</strong>
-              <p style="margin: 6px 0 0; font-size: 0.92rem; color: var(--text-soft);">
-                사람과 상황에게 다정하게 대하는 것을 중요하게 생각합니다.
-              </p>
-            </div>
-            <div class="strength-item">
-              <span class="num">STRENGTH 02</span>
-              <strong>멋지다</strong>
-              <p style="margin: 6px 0 0; font-size: 0.92rem; color: var(--text-soft);">
-                모르는 것을 솔직히 인정하고, 모르는 채로 넘어가지 않고 끝까지
-                이해하려는 태도가 멋있다고 생각합니다. 남의 결과물을 볼 때
-                디테일 한 부분을 놓치지 않는 것도 그렇습니다.
-              </p>
-            </div>
-            <div class="strength-item">
-              <span class="num">STRENGTH 03</span>
-              <strong>공부를 잘한다</strong>
-              <p style="margin: 6px 0 0; font-size: 0.92rem; color: var(--text-soft);">
-                배우고 이해하는 과정을 즐깁니다.
-              </p>
-            </div>
+        <div class="daily-grid">
+          <div class="daily-card reveal">
+            <h3>취미: 바닥 쓰레기 줍기</h3>
+            <p>
+              일상 속에서 바닥의 쓰레기를 줍는 것을 좋아합니다. 작은 행동이 주변을 조금
+              더 깨끗하게 만든다고 생각합니다.
+            </p>
           </div>
+
+          <div class="daily-card reveal">
+            <h3>좋아하는 것</h3>
+            <p>
+              조용한 곳에서 문제를 천천히 푸는 시간, 그리고 뭔가를 만들고 나서
+              ‘이게 되네’ 하는 순간을 좋아합니다. 사소한 것도 끝까지 해 보고
+              싶은 편이라, 좋아하는 것도 그 과정으로 이어지는 것들이 많습니다.
+            </p>
+          </div>
+
+          <div class="daily-card reveal">
+            <h3>영감을 주는 활동</h3>
+            <p>
+              작은 일을 꾸준히 해 내는 사람들을 보면 영감이 생깁니다.
+              잘해야 시작한다는 생각보다는, 일단 시작해 보고 고치는 쪽이
+              더 재미있다는 걸 요즘 자주 느낍니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="value-note reveal">
+          중요하게 생각하는 가치: <strong>일체유심조</strong>
+          — 마음(생각)이 상황을 좌우한다는 뜻으로 받아들이고 있습니다.
         </div>
       </div>
     </section>
